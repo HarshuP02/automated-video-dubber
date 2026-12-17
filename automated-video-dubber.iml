@@ -4,6 +4,8 @@
     <exclude-output />
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/output" />
+      <excludeFolder url="file://$MODULE_DIR$/work" />
     </content>
     <orderEntry type="jdk" jdkName="~/IdeaProjects/automated-video-dubber/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
